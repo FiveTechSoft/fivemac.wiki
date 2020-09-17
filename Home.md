@@ -6,7 +6,7 @@
     make
     ```
 
-    * [Build Harbour for Apple OSX](https://github.com/FiveTechSoft/mod_harbour/blob/master/osx/readme.md)
+    * [Build Harbour for Apple OSX](https://github.com/FiveTechSoft/Harbour_builder/blob/master/.github/workflows/harbour_darwin_osx.yml)
 
   * Reference guide
     * [Functions](Functions-provided-by-FiveMac)
