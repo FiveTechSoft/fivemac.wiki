@@ -2,6 +2,8 @@
 
     ```
     git clone https://github.com/fivetechsoft/fivemac
+    cd fivemac
+    make
     ```
 
     * [Build Harbour for Apple OSX](https://github.com/FiveTechSoft/mod_harbour/blob/master/osx/readme.md)
