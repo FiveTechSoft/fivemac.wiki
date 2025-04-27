@@ -1,0 +1,1 @@
+[https://deepwiki.com/FiveTechSoft/fivemac](https://deepwiki.com/FiveTechSoft/fivemac)
